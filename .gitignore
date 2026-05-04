@@ -26,3 +26,12 @@ yarn-error.log*
 .vscode
 
 # .env
+
+# Spec Kit
+.specify/
+.github/
+specs/
+
+# Local config and generated files
+backend/jest.config.js
+backend/package-lock.json
